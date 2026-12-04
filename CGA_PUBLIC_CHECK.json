@@ -1,0 +1,113 @@
+{
+ "schema": "cain42.admission.public_check.v1",
+ "at": "2026-11-28T16:34:01Z",
+ "checks": [
+  {
+   "check": "https://cainstudio.online page200",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online status",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online seal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online block present",
+   "ok": true,
+   "detail": "[('cga', '793'), ('hdo', '792'), ('e464t', '791')]"
+  },
+  {
+   "check": "https://cainstudio.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online page200",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online status",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online seal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online block present",
+   "ok": true,
+   "detail": "[('cga', '793'), ('hdo', '792'), ('e464t', '791')]"
+  },
+  {
+   "check": "https://mcpgate.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click page200",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click status",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click seal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click block present",
+   "ok": true,
+   "detail": "[('osch', '726'), ('aln', '775'), ('cga', '793')]"
+  },
+  {
+   "check": "https://clawx.click bundle merkle",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "passed": 21,
+ "all_pass": true
+}

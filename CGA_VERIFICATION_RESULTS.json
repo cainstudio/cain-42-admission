@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.admission.verification.v1",
+ "returncode": 0,
+ "output": "PASS manifest_signature\nPASS file_hashes\nPASS merkle_root\nPASS merkle_file\nPASS engine_withheld\nPASS no_engine_source\nPASS salt_commitment\nPASS status_line\nPASS no_model_calls\nPASS memory_chain_and_signatures \u2014 816 entries, 0 bad\nPASS memory_no_authority\nPASS salt1_pool\nPASS salt1_sealed\nPASS salt2_pool\nPASS salt2_sealed\nPASS campaign_replay \u2014 []\nPASS hypothesis_H1\nPASS hypothesis_H2\nPASS hypothesis_H3\nPASS hypothesis_H4\nPASS hypothesis_H5\nPASS hypothesis_H6\nPASS verdict \u2014 NOT_SUPPORTED\n{\"checks\": \"done\", \"failures\": [], \"verdict\": \"NOT_SUPPORTED\"}\n",
+ "stderr": ""
+}
